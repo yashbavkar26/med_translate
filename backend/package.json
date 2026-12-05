@@ -1,0 +1,19 @@
+{
+  "name": "medtranslate-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test src/server.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.1",
+    "formidable": "^3.5.4",
+    "pdf-parse": "^1.1.1"
+  }
+}
